@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "dev": "altair-4cd21",
+    "test": "altairtest",
+    "prod": "altairprod"
+  }
+}
